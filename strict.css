@@ -1,0 +1,41 @@
+body{
+    background-color: rgb(170, 197, 213);
+}
+.container{
+    background-color: rgb(193, 212, 222);
+    margin: auto;
+    padding: 10px 5px;
+}
+
+.SP{
+    text-align: center;
+
+}
+
+.icons{
+    margin: auto;
+    width: 90%;
+}
+.icons div{
+    padding:25px 0 0 0;
+    display: inline-block;
+    text-align: center;
+    width: 33%;
+}
+.one{
+width: 90%;
+margin: auto;
+}
+
+footer{
+padding: 25px;
+background-color: transparent;
+text-align: right;
+}
+
+a{
+text-decoration: none;
+font-size: 36px;
+margin: 5px;
+color: #fafbfc;
+}
